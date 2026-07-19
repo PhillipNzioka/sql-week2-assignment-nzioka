@@ -1,4 +1,8 @@
 -- ============ SECTION C - Querying the Data (Filtering with WHERE) ============================
+-- Name: Phillip Nzioka
+-- Date: 2026-7-19
+-- ==============================================================================================
+
 
 SET search_path TO greenwood_academy;
 

@@ -1,4 +1,8 @@
 -- ============= SECTION B - Filling the Database (DML: INSERT, UPDATE, DELETE) ==============
+-- Name: Phillip Nzioka
+-- Date: 2026-7-19
+-- ============================================================================================
+
 
 SET search_path TO greenwood_academy;
 

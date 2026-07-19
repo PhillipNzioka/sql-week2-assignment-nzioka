@@ -1,4 +1,7 @@
 -- ================= SECTION D - Range, Membership & Search Operators ================================
+-- Name: Phillip Nzioka
+-- Date: 2026-7-19
+-- ===================================================================================================
 
 SET search_path TO greenwood_academy;
 
